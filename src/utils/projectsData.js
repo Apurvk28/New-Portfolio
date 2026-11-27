@@ -1,52 +1,26 @@
-import fableVideo from '../projects/video/fable_video.mov';
-
 export const FEATURED_PROJECTS = [
   {
-    src: '/assets/projects/fable.png',
-    image: '/assets/projects/fable.png',
-    video: fableVideo,
-    alt: 'Fable',
-    title: 'Fable',
-    subtitle: 'Autonomous AI Agent Workshop & Execution Platform',
-    description: 'Developer-focused MERN platform for authoring, configuring, and running autonomous AI agents. Features transparent ReAct (Reasoning + Acting) execution inspection with full step telemetry, deterministic tool sandboxes (safe AST, math, string, and time evaluation), and immutable execution snapshots for reproducible audit trails.',
-    tag: 'Autonomous AI Agents',
+    src: '/assets/projects/ShopNext.png',
+    image: '/assets/projects/ShopNext.png',
+    alt: 'ShopNext',
+    title: 'ShopNext',
+    subtitle: 'Enterprise Full-Stack E-Commerce Platform',
+    description: 'Production-grade full-stack MERN e-commerce platform featuring a customer storefront and admin portal. Implements server-side price recalculation with Razorpay HMAC SHA-256 payment verification, 6-digit OTP email authentication via Nodemailer, Cloudinary CDN media uploads, and persistent Redux Toolkit cart management.',
+    tag: 'Full-Stack E-Commerce',
     color: '#0F172A',
     textColor: '#FFFFFF',
     link: null,
-    github: 'https://github.com/Apurvk28/fable',
-    category: 'AI & AGENTIC SYSTEMS',
+    github: 'https://github.com/Apurvk28/ShopNext',
+    category: 'FULL-STACK E-COMMERCE',
     deliverables: [
-      'Autonomous ReAct Execution Engine with Loop Telemetry',
-      'Deterministic Tool Sandboxes (Safe AST, Math & Time Evaluation)',
-      'White-Box Execution Traces (Step Duration & Token Breakdown)',
-      'Immutable Agent Configuration Snapshots & Multi-Tenant Scoping',
-      'AI-Assisted Natural Language Agent Blueprint Generator'
+      'Razorpay Payment Gateway with Server-Side Price Validation & HMAC SHA-256 Verification',
+      '2-Step JWT Authentication with 6-Digit Email OTP Verification (Nodemailer)',
+      'Admin Portal for Revenue Analytics, Order Management & Inventory CRUD',
+      'Cloudinary CDN Media Upload Pipeline via Multer',
+      'Persistent Redux Toolkit Cart State & Hardened Express Security (Helmet, Rate Limiting)'
     ],
-    tools: ['React 18', 'Node.js', 'Express', 'MongoDB', 'Groq LPU', 'Tailwind CSS', 'Vite'],
-    stats: 'Sub-second agent execution on Groq LPU with multi-turn ReAct loops and 100% auditable execution traces.'
-  },
-  {
-    src: '/assets/projects/wagr.png',
-    image: '/assets/projects/wagr.png',
-    alt: 'Wagr.io',
-    title: 'Wagr.io',
-    subtitle: 'AI-Powered Social Prediction Exchange',
-    description: 'State-of-the-art fintech prediction exchange platform where users forecast real-world outcomes across Tech, Finance, Politics, and Crypto with zero financial risk using Market Exchange Points (MXP). Combines automated AI market sentiment analysis powered by Groq LLMs with dynamic odds recalculation, calendar contract lifecycles, and client-side financial PDF reports.',
-    tag: 'Fintech & Prediction Markets',
-    color: '#0B192C',
-    textColor: '#FFFFFF',
-    link: null,
-    github: 'https://github.com/Apurvk28/wagr',
-    category: 'FINTECH & PREDICTION MARKETS',
-    deliverables: [
-      'Automated AI Market Sentiment & Probability Recalculation Engine',
-      'Risk-Free Virtual Token Economy (Market Exchange Points - MXP)',
-      'Daily Calendar (12:05 AM - 11:00 PM) & Long-Term Contract Lifecycles',
-      'Client-Side Formatted PDF Financial Reporting Engine (jsPDF)',
-      'Interactive UI with Vinyl Music Player & Real-Time Price Shift Logs'
-    ],
-    tools: ['React 18', 'TypeScript', 'Node.js', 'Groq LLM', 'Tailwind CSS', 'jsPDF', 'Framer Motion'],
-    stats: 'Dynamic AI-driven odds shifts between 1% and 99% with automated Groq LLM news headline impact analysis.'
+    tools: ['React 19', 'Redux Toolkit', 'Node.js', 'Express', 'MongoDB', 'Razorpay', 'Cloudinary', 'Tailwind CSS', 'Vite'],
+    stats: 'End-to-end encrypted Razorpay checkout with HMAC SHA-256 signature verification and automated OTP onboarding.'
   },
   {
     src: '/assets/projects/fincept.png',
@@ -70,6 +44,29 @@ export const FEATURED_PROJECTS = [
     ],
     tools: ['FastAPI', 'Google Gemini AI', 'React 18', 'TypeScript', 'MongoDB', 'Tailwind CSS', 'Framer Motion'],
     stats: 'Multi-agent reasoning pipeline with self-correcting critic loops and unified multi-broker statement reconciliation.'
+  },
+  {
+    src: '/assets/projects/wagr.png',
+    image: '/assets/projects/wagr.png',
+    alt: 'Wagr.io',
+    title: 'Wagr.io',
+    subtitle: 'AI-Powered Social Prediction Exchange',
+    description: 'State-of-the-art fintech prediction exchange platform where users forecast real-world outcomes across Tech, Finance, Politics, and Crypto with zero financial risk using Market Exchange Points (MXP). Combines automated AI market sentiment analysis powered by Groq LLMs with dynamic odds recalculation, calendar contract lifecycles, and client-side financial PDF reports.',
+    tag: 'Fintech & Prediction Markets',
+    color: '#0B192C',
+    textColor: '#FFFFFF',
+    link: null,
+    github: 'https://github.com/Apurvk28/wagr',
+    category: 'FINTECH & PREDICTION MARKETS',
+    deliverables: [
+      'Automated AI Market Sentiment & Probability Recalculation Engine',
+      'Risk-Free Virtual Token Economy (Market Exchange Points - MXP)',
+      'Daily Calendar (12:05 AM - 11:00 PM) & Long-Term Contract Lifecycles',
+      'Client-Side Formatted PDF Financial Reporting Engine (jsPDF)',
+      'Interactive UI with Vinyl Music Player & Real-Time Price Shift Logs'
+    ],
+    tools: ['React 18', 'TypeScript', 'Node.js', 'Groq LLM', 'Tailwind CSS', 'jsPDF', 'Framer Motion'],
+    stats: 'Dynamic AI-driven odds shifts between 1% and 99% with automated Groq LLM news headline impact analysis.'
   },
   {
     src: '/assets/projects/dlm.png',

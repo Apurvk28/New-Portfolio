@@ -38,7 +38,7 @@ export default function App() {
     return () => {
       window.removeEventListener('beforeunload', handleBeforeUnload);
     };
-  }, []);
+  }, []); 
 
   const showToast = useCallback((message) => {
     const id = Date.now() + Math.random();
