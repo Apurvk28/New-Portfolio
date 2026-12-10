@@ -16,7 +16,7 @@ export default function ResumeModal({ isOpen, onClose }) {
 
   if (!isOpen) return null;
 
-  const resumeUrl = '/assets/resume/ApurvResume.pdf';
+  const resumeUrl = '/assets/resume/Apurv_Resume.pdf';
 
   return (
     <div

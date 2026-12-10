@@ -104,7 +104,7 @@ export default function ContactModal({ isOpen, onClose }) {
             SEND AN EMAIL ↗
           </a>
           <a
-            href="/assets/resume/ApurvResume.pdf"
+            href="/assets/resume/Apurv_Resume.pdf"
             download="Apurv_Khairnar_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
