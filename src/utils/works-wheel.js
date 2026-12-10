@@ -234,7 +234,7 @@ export function initWorksWheel(container, options = {}) {
 
   // Front-card title - cleanly centered above the drum on mobile, elegant side headline on desktop
   const titleEl = document.createElement("div");
-  titleEl.className = "pointer-events-none absolute top-2 sm:top-4 left-0 right-0 text-center md:top-1/2 md:left-[7%] md:right-auto md:text-left md:-translate-y-1/2 tracking-tight font-black uppercase text-neutral-900 opacity-0 select-none z-10 max-w-[90%] md:max-w-[38%] mx-auto md:mx-0 leading-[1.1] transition-opacity duration-300";
+  titleEl.className = "pointer-events-none absolute top-2 sm:top-4 left-0 right-0 text-center md:top-1/2 md:left-[4%] md:right-auto md:text-left md:-translate-y-1/2 tracking-tight font-black uppercase text-neutral-900 opacity-0 select-none z-10 max-w-[90%] md:max-w-[26%] mx-auto md:mx-0 leading-[1.1] transition-opacity duration-300";
   titleEl.textContent = items[0] ? items[0].title : "";
   section.appendChild(titleEl);
 
@@ -319,7 +319,7 @@ export function initWorksWheel(container, options = {}) {
 
     const isMobile = (stage.w || 800) < 768;
     labelEl.style.fontSize = `${currentMetrics.title}px`;
-    titleEl.style.fontSize = `${isMobile ? Math.min(22, Math.max(16, currentMetrics.title)) : currentMetrics.title * 0.9}px`;
+    titleEl.style.fontSize = `${isMobile ? Math.min(22, Math.max(16, currentMetrics.title)) : currentMetrics.title * 0.82}px`;
   }
 
   applyMetrics();

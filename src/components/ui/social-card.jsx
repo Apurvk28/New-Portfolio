@@ -65,12 +65,20 @@ export function SocialCard({
     <div className="sc-wrap">
       <div className="sc-header">
         <span className="sc-heading">Social Profiles</span>
-        <p className="sc-sub">
+        <p className="sc-sub hidden md:block">
           Hover over the card to reveal and connect across platforms.
+        </p>
+        <p className="sc-sub md:hidden">
+          Click on the card to reveal and connect across platforms.
         </p>
       </div>
 
-      <div className="sc-card" tabIndex={0} aria-label="Social Profiles">
+      <div
+        className="sc-card"
+        tabIndex={0}
+        aria-label="Social Profiles"
+        onClick={(e) => e.currentTarget.focus()}
+      >
         <div className="sc-background" />
         <div className="sc-logo">{title}</div>
 
