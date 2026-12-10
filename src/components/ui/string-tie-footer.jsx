@@ -1,4 +1,5 @@
 import * as React from "react"
+import SocialCard from "./social-card"
 
 /**
  * String Tie Footer — a closing "thank you" footer built like a string-and-button
@@ -1054,25 +1055,7 @@ export default function StringTieFooter({
                   </a>
                 </div>
               )}
-              {links.length > 0 && (
-                <nav className="stt-links" aria-label="Elsewhere">
-                  {links.map((l, i) => (
-                    <a
-                      key={i}
-                      className="stt-link"
-                      href={l.href || "#"}
-                      target={external(l.href) ? "_blank" : undefined}
-                      rel={external(l.href) ? "noopener noreferrer" : undefined}
-                      onClick={(e) => {
-                        if (!l.href || l.href === "#") e.preventDefault()
-                      }}
-                    >
-                      {l.label}
-                      <Arrow />
-                    </a>
-                  ))}
-                </nav>
-              )}
+              <SocialCard />
             </div>
 
             {(regards || signature.length > 0 || signatureText) && (

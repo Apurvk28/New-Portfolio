@@ -9,7 +9,7 @@ export const FEATURED_PROJECTS = [
     tag: 'Full-Stack E-Commerce',
     color: '#0F172A',
     textColor: '#FFFFFF',
-    link: null,
+    link: 'https://shopnext-sh.onrender.com/',
     github: 'https://github.com/Apurvk28/ShopNext',
     category: 'FULL-STACK E-COMMERCE',
     deliverables: [
@@ -32,7 +32,7 @@ export const FEATURED_PROJECTS = [
     tag: 'Quantitative Finance & Multi-Agent AI',
     color: '#17153B',
     textColor: '#FFFFFF',
-    link: null,
+    link: 'https://fincept.vercel.app/',
     github: 'https://github.com/RutuGhatge/Fincept',
     category: 'QUANTITATIVE FINANCE & AI',
     deliverables: [
@@ -78,7 +78,7 @@ export const FEATURED_PROJECTS = [
     tag: 'Generative AI & Workflow Automation',
     color: '#1E201E',
     textColor: '#FFFFFF',
-    link: null,
+    link: 'https://dlm-gen-ai.vercel.app/',
     github: 'https://github.com/DocumentLifeManagement/DLM-gen-ai',
     category: 'GENERATIVE AI & BPMN',
     deliverables: [

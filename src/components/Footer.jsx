@@ -9,7 +9,7 @@ export default function Footer({ onOpenContact }) {
       title="Thank"
       titleAccent="You"
       tapes={["Looking Forward to", "Connect with You!"]}
-      email="khairnarapurv@gmail.com"
+      email=""
       links={[
         { label: "linkedin.com/in/apurvk28", href: "https://www.linkedin.com/in/apurvk28" },
         { label: "github.com/Apurvk28", href: "https://github.com/Apurvk28" },
