@@ -253,7 +253,7 @@ export default function AboutSection({ onOpenContact, onOpenResume }) {
                         </span>
                         <div className="h-px bg-white/20 w-4 sm:w-6"></div>
                         <span className="text-[9px] sm:text-[10px] font-mono tracking-widest uppercase text-neutral-200 drop-shadow-[0_1px_2px_rgba(0,0,0,0.9)]">
-                          UI/UX &bull; WEB DESIGN &bull; WEBFLOW &bull; FIGMA
+                          REACT &bull; NODE.JS &bull; EXPRESS.JS &bull; MONGODB
                         </span>
                       </div>
                       <p className="text-[11px] sm:text-xs font-medium leading-relaxed tracking-wider uppercase text-white drop-shadow-[0_1px_3px_rgba(0,0,0,0.95)]">
