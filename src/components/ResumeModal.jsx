@@ -28,7 +28,7 @@ export default function ResumeModal({ isOpen, onClose }) {
     >
       <div
         id="resume-modal-card"
-        className="bg-white rounded-[28px] sm:rounded-[32px] w-full max-w-4xl lg:max-w-5xl h-[92vh] max-h-[95vh] flex flex-col p-4 sm:p-6 shadow-2xl border border-neutral-100 relative"
+        className="bg-white rounded-[28px] sm:rounded-[32px] w-full max-w-4xl lg:max-w-5xl h-auto max-h-[90vh] md:h-[92vh] md:max-h-[95vh] flex flex-col p-4 sm:p-6 shadow-2xl border border-neutral-100 relative"
       >
         {/* Header */}
         <div className="flex flex-wrap items-center justify-between gap-3 pb-4 mb-4 border-b border-neutral-100 shrink-0">
@@ -72,11 +72,11 @@ export default function ResumeModal({ isOpen, onClose }) {
         </div>
 
         {/* PDF Viewer Body */}
-        <div className="flex-1 w-full h-full rounded-2xl overflow-hidden border border-neutral-200/90 bg-neutral-100 shadow-inner relative flex items-center justify-center">
+        <div className="w-full aspect-[8.5/11] md:aspect-auto md:flex-1 md:h-full rounded-lg overflow-hidden border border-neutral-200/90 bg-white shadow-inner relative flex items-center justify-center">
           <object
             data={`${resumeUrl}#toolbar=0&navpanes=0`}
             type="application/pdf"
-            className="w-full h-full rounded-2xl"
+            className="w-full h-full rounded-lg"
           >
             <div className="p-8 text-center flex flex-col items-center justify-center space-y-4">
               <p className="text-sm text-neutral-600 font-medium">
